@@ -1,2 +1,46 @@
-# -fleet-management-demo
-Custom web-based fleet and maintenance management system built with Python, Flask and SQLite. Designed to optimize fleet operations, maintenance scheduling and business workflows.
+# FleetOps — Fleet & Maintenance Management
+
+**Portfolio demo · v1.2**
+
+FleetOps is a lightweight web application designed around everyday fleet maintenance workflows. It prioritizes actionable information, clear deadlines and straightforward record keeping over decorative dashboards.
+
+## Features
+
+- Fleet overview with 48 fictional vehicles and status-based filters.
+- Individual vehicle records, inspection deadlines and maintenance history.
+- Preventive inspection monitoring and service scheduling.
+- Workshop work orders, unique order numbers, release forecasts and completion tracking.
+- Excel export of fleet, maintenance and appointment records.
+- Automatically initialized SQLite database with sample data.
+
+## Run locally
+
+Requires Python 3.10 or newer.
+
+```bash
+python -m pip install -r requirements.txt
+python app.py
+```
+
+Open http://127.0.0.1:8080 in your browser. The database is created automatically on first launch.
+
+## Example workflow
+
+1. Filter the fleet by overdue inspections.
+2. Open a vehicle record and schedule a service.
+3. Record a completed checklist with a unique work order number.
+4. Return to the dashboard to see the recalculated status.
+
+Scheduling alone does not reset the inspection deadline.
+
+## Technology
+
+Python, Flask, Jinja, SQLite, HTML, CSS and openpyxl.
+
+## Scope and limitations
+
+This is a local portfolio demonstration, not a production-ready service. All seeded records are fictional. It does not include user authentication or role-based access control. Do not expose it directly to the internet or use it to store confidential information. A production deployment requires additional security, validation, backups and operational testing.
+
+## Author
+
+Davi Vieira — Business systems development and process automation, with a background in logistics and operations.
